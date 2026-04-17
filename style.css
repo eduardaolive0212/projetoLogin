@@ -1,0 +1,36 @@
+body {
+	font-family: 'Times New Roman', Times, serif;
+	background: #d2f7f0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+.container {
+	background: white;
+	padding: 20px;
+	border-radius: 10px;
+	width: 300px;
+	text-align: center;
+}
+
+input {
+	width: 90%;
+	padding: 10px;
+	margin: 8px 0;
+}
+
+button {
+	padding: 10px;
+	width: 100%;
+	background: #9019aa;
+	color: white;
+	border: none;
+	cursor: pointer;
+}
+
+a {
+	display: block;
+	margin-top: 10px;
+}
